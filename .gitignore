@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+
+.env
+.env.*
+!.env.example
+
+reports/
+reports/*.json
+reports/*.raw.json
+reports/*.sample.json
+reports/*.csv
+reports/*.md
+
+*.log

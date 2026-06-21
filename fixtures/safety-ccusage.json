@@ -1,0 +1,40 @@
+{
+  "sessions": [
+    {
+      "date": "2026-06-20",
+      "model": "gpt-5.4-mini-secret-raw-model",
+      "inputTokens": 230000,
+      "outputTokens": 10000,
+      "totalTokens": 240000,
+      "sessionId": "raw-session-id-should-not-leak",
+      "projectPath": "C:\\Users\\Example\\secret-project\\repo",
+      "prompt": "PROMPT_BODY_SHOULD_NOT_LEAK",
+      "assistant": "ASSISTANT_BODY_SHOULD_NOT_LEAK",
+      "source": "function secretSourceCodeShouldNotLeak() { return 1; }",
+      "extraPrompt": "SECRET_PROMPT_TEXT_SHOULD_NOT_LEAK",
+      "extraAssistant": "SECRET_ASSISTANT_TEXT_SHOULD_NOT_LEAK",
+      "apiKey": "sk-should-not-leak",
+      "customer": "CUSTOMER_NAME_SHOULD_NOT_LEAK",
+      "costUsd": 123.45
+    },
+    {
+      "date": "2026-06-21",
+      "model": "unclassified-secret-model-string",
+      "inputTokens": 100,
+      "outputTokens": 1000,
+      "totalTokens": 1100,
+      "sessionId": "another-raw-session-id",
+      "projectPath": "D:\\Work\\customer-name\\another-repo",
+      "messages": ["SOURCE_CODE_SNIPPET_SHOULD_NOT_LEAK"]
+    },
+    {
+      "date": "2026-06-22",
+      "model": "   ",
+      "inputTokens": 10,
+      "outputTokens": 1,
+      "totalTokens": 11,
+      "sessionId": "blank-model-session",
+      "projectPath": "E:\\Private\\path"
+    }
+  ]
+}
